@@ -9,7 +9,6 @@
 #SBATCH -e /scratch/aob2x/compBio/logs/tidyVCF.%A_%a.err # Standard error
 #SBATCH -p standard
 #SBATCH --account berglandlab_standard
-#SBATCH --array=1-4
 
 ### one array task per VCF (see VCFS below)
 ### run as:  sbatch --array=1-3 tidyVCFs.sh
