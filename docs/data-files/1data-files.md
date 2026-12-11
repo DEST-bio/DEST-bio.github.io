@@ -24,7 +24,7 @@ A file with the https URLS for all BAM files is <a href="https://berglandlab.pod
 
 | folder                                  | description       |
 |:----------------------------------------|:------------------|
-| [SNP Tables](/data-files/SNP-tables)                 | Final SNP tables for PoolSNP and SNAPE (VCF/BCF/GDS) |
+| [SNP Tables](/data-files/SNP-tables)                 | Final SNP tables for PoolSNP and SNAPE (VCF/BCF/GDS); *D. melanogaster* and *D. simulans* |
 | [SYNC, BAM, and BED Files](/data-files/sync-bam-bed) | gSYNC files, BED filtering files, BAM files |
 | [Pipeline Output](/data-files/pipeline-output)                 | Full output of the mapping pipeline  |
-| [Metadata](/data-files/metadata)                 | Collection metadata |
+| [Metadata](/data-files/metadata)                 | Collection metadata (*D. melanogaster* and *D. simulans*) |

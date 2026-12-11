@@ -7,6 +7,16 @@ permalink: /changelog
 # Release Notes
 ---
 
+### 11 December 2026
+* Renamed Crimean samples to list UA as prefix (`RU_Cri_Yal_*` -> `UA_Cri_Yal_*`, 5 samples)
+* Fixed metadata: `dest_v2.samps_11Dec2026.csv`
+* Renamed BAM headers (read groups now carry the UA names, so the MD5 hashes of these BAMs have changed)
+* Reheadered VCF and rebuilt GDS
+* New VCF, GDS, and metadata files have 11Dec2026 string.
+* Added the DEST_V2 *D. melanogaster* SNAPE SNP table to the [SNP Tables](/data-files/SNP-tables) page (VCF + GDS): `dest.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict`. PoolSeq samples, no replicates. The snpEff `ANN` field was dropped to reduce file size; the snpEff `EFF` annotation is retained.
+* Added the DEST *D. simulans* SNAPE SNP table (VCF + GDS, Dsim3.1 coordinates): `dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff`
+* Added the *D. simulans* sample metadata to the [Metadata](/data-files/metadata) page
+
 ### 24 August 2024
 * Newest version is now 24August2024
 * Several latitudes and longitudes were incorrect in previous verisons of the DESTv2 meta-data. This led to problems with the automatic identification of provinces and subsequent sample names. Lat & long entries have been manually corrected by the collectors and the sample metadata has been updated.
