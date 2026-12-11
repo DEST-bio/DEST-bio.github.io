@@ -11,8 +11,8 @@
 #SBATCH --account berglandlab_standard
 
 ### one array task per VCF (see VCFS below)
-### run as:  sbatch --array=1-3 tidyVCFs.sh
-### dry run: DRY_RUN=1 SLURM_ARRAY_TASK_ID=4 bash tidyVCFs.sh
+### run as:  sbatch --array=1-3 ~/DEST-bio.github.io/script/releases/tidyVCFs.sh
+### sacct -j 24334086
 
 #mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.vcf.gz dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz
 
@@ -55,3 +55,12 @@ if [[ $VCF == "$SIM_VCF" ]]; then
 fi
 
 run Rscript --vanilla "$RSCRIPT" "$VCF"
+
+mv dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds.gz                    ../gds/dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds
+mv dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds.gz     ../gds/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds
+mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.gds.gz            ../gds/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.gds
+
+
+rm *10Nov2020* *25Feb2023* *26April2023* *3May2024* *8Jun2023*
+
+mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.gds dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds

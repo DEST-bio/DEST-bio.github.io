@@ -10,18 +10,21 @@ Two steps, because the data files are on Rivanna and the repo may not be:
      /project/berglandlab/DEST/vcf, /gds/ is /project/berglandlab/DEST/gds; reads every byte):
 
        python3 script/update_snp_tables.py md5 \
-           /project/berglandlab/DEST/gds/dest.all.PoolSNP.001.50.11Dec2026.ann.gds \
-           /project/berglandlab/DEST/vcf/dest.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz \
-           /project/berglandlab/DEST/vcf/dest.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz.tbi \
-           /project/berglandlab/DEST/gds/dest.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds \
-           /project/berglandlab/DEST/vcf/dest.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz \
-           /project/berglandlab/DEST/vcf/dest.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz.tbi \
-           /project/berglandlab/DEST/gds/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.gds \
-           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.vcf.gz \
-           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.vcf.gz.tbi \
+           /project/berglandlab/DEST/gds/dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds \
+           /project/berglandlab/DEST/vcf/dest.mel.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz \
+           /project/berglandlab/DEST/vcf/dest.mel.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz.tbi \
+           /project/berglandlab/DEST/gds/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds \
+           /project/berglandlab/DEST/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz \
+           /project/berglandlab/DEST/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz.tbi \
+           /project/berglandlab/DEST/gds/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds \
+           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz \
+           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz.tbi \
            > script/releases/11Dec2026.md5.tsv
 
-     D. simulans files (dest.sim.*) keep their own date (20Nov2025_sim); the page's
+     D. melanogaster files are named dest.mel.*; earlier releases were plain dest.* (e.g.
+     dest.all.PoolSNP.001.50.24Aug2024.ann.gds), and those rows are still treated as the
+     same files, so they lose their "current version" tag. D. simulans files (dest.sim.*)
+     keep their own date (20Nov2025, or 20Nov2025_sim in the VCF names); the page's
      "current version" line follows the D. melanogaster files.
 
   2. In the repo, update the page (and assets/gds.txt, assets/vcf.txt):
@@ -116,7 +119,11 @@ def version_of(name):
 
 
 def series_of(name):
-    """File name with its version token blanked: rows of the same file across releases share it."""
+    """File name with its version token blanked: rows of the same file across releases share it.
+    The species tag added in 11Dec2026 (dest.mel.*) is dropped, so dest.mel.all.PoolSNP...
+    matches the earlier dest.all.PoolSNP... rows."""
+    if name.startswith("dest.mel."):
+        name = "dest." + name[len("dest.mel."):]
     return VERSION_RE.sub(".{V}.", name, count=1)
 
 

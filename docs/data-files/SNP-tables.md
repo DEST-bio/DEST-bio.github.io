@@ -33,8 +33,6 @@ You can also download all files including SNP tables using Globus (it is free). 
 
 | File Name                                    | Download       | Description   | MD5 Hash   | Size   |
 |:----------------------------------------|:------------------|:------------------|:--------|
-| dest.all.PoolSNP.001.50.24Aug2024.ann.vcf.gz | [Download](https://berglandlab.pods.uvarc.io/vcf/dest.all.PoolSNP.001.50.24Aug2024.ann.vcf.gz){: .btn .btn-primary }  | DEST_V2 - current version 24Aug2024  | ebecc1d45398bcc40b24929a2c29efa9  | 11G  |
-| dest.all.PoolSNP.001.50.24Aug2024.ann.vcf.gz.tbi | [Download](https://berglandlab.pods.uvarc.io/vcf/dest.all.PoolSNP.001.50.24Aug2024.ann.vcf.gz.tbi){: .btn .btn-primary }  | DEST_V2 - current version 24Aug2024 | 30664919120efbe15c70b37eb4a6e4ce  |
 | dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.vcf.gz | [Download](https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.vcf.gz){: .btn .btn-primary }  | DEST_V1 | b1d77695b2ad9732e2209699f55cef6e  |
 | dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.vcf.gz.tbi   | [Download](https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.vcf.gz.tbi){: .btn .btn-primary }  | DEST_V1 | 4eb0353058caa134248696bd271c0c71  |
 | dest.PoolSeq.SNAPE.NA.NA.10Nov2020.ann.vcf.gz   | [Download](https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.SNAPE.NA.NA.10Nov2020.ann.vcf.gz){: .btn .btn-primary }  | DEST_V1 | eceebf5df4c415999062474b16f8b9d0  |
