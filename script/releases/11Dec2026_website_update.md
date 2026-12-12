@@ -22,10 +22,10 @@ Notes for updating DEST-bio.github.io after the 11Dec2026 data release. This fol
 - New metadata: `dest_v2.samps_11Dec2026.csv` (and `.xa.csv`, which adds the `sr` column).
 - Added to the site for the first time:
   - *D. simulans* SNAPE (Dsim3.1 coordinates):
-    - `dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz` (+ `.tbi`)
-    - `dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds` (no `_sim` in the GDS name)
+    - `dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz` (+ `.tbi`)
+    - `dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds`
 
-    These came from `/project/berglandlab/alan/privatePolymorphisms/simulans/` as `dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.*`. The same files are staged for Zenodo in `AxisOfEndemism/zenodo/stage_zenodo.sh`. In `DEST/vcf/` the VCF was renamed, re-indexed, and its GDS rebuilt by `tidyVCFs.sh` (see below). It keeps its own version date (20Nov2025); the page's "current version" line follows the *D. melanogaster* files.
+    These came from `/project/berglandlab/alan/privatePolymorphisms/simulans/` as `dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.*`. In `DEST/vcf/` the VCF was renamed (`_sim` and `.NOREP.ann` dropped) and re-indexed, and its GDS was rebuilt by `tidyVCFs.sh` (see below). `AxisOfEndemism/zenodo/stage_zenodo.sh` stages the same data for Zenodo; check it uses the new names. It keeps its own version date (20Nov2025); the page's "current version" line follows the *D. melanogaster* files.
   - *D. simulans* metadata: `DEST-bio/DESTv2-SNAPE/analysis/simulans/metadata/simulans_pooled.meta.use.csv` (already on GitHub).
 
 The cluster-side scripts that made these files are in `misc/1000G/renameDEST_RU_UA/` (`1.renameDirectories.sh`, `2.renameBAM.sh`, `3.renameVCF.sh`, `4.renameMetaData.sh`).
@@ -61,8 +61,8 @@ python3 script/update_snp_tables.py md5 \
     /project/berglandlab/DEST/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz \
     /project/berglandlab/DEST/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz.tbi \
     /project/berglandlab/DEST/gds/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds \
-    /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz \
-    /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz.tbi \
+    /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz \
+    /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz.tbi \
     > script/releases/11Dec2026.md5.tsv
 ```
 
@@ -110,7 +110,8 @@ Both `update` and `rename` are safe to rerun; a second run changes nothing.
   - the *D. simulans* SNAPE file and metadata;
   - the changed BAM MD5s;
   - the "meatadata" typo fixed.
-- **SNP Tables page** (`docs/data-files/SNP-tables.md`): removed the `dest.all.PoolSNP.001.50.24Aug2024.ann.vcf.gz` and `.vcf.gz.tbi` rows (files no longer served).
+- **SNP Tables page** (`docs/data-files/SNP-tables.md`): removed rows whose files are no longer served: the `dest.all.PoolSNP.001.50.24Aug2024.ann.vcf.gz` and `.vcf.gz.tbi` rows, and all nine DEST_V1 (10Nov2020) GDS, VCF and `.tbi` rows. The DEST_V1 header BCF rows stay. `assets/gds.txt` and `assets/vcf.txt` follow. Reran `update` to relabel the 24Aug2024 GDS row, which the Rivanna run had missed.
+- **Release notes** (`docs/CHANGE_LOG.md`): corrected the *D. melanogaster* SNAPE and *D. simulans* file names, and noted the removed downloads.
 - **Data Files overview** (`docs/data-files/1data-files.md`): the SNP Tables and Metadata rows now mention both species.
 
 ## Notes

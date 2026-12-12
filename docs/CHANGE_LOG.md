@@ -13,9 +13,10 @@ permalink: /changelog
 * Renamed BAM headers (read groups now carry the UA names, so the MD5 hashes of these BAMs have changed)
 * Reheadered VCF and rebuilt GDS
 * New VCF, GDS, and metadata files have 11Dec2026 string.
-* Added the DEST_V2 *D. melanogaster* SNAPE SNP table to the [SNP Tables](/data-files/SNP-tables) page (VCF + GDS): `dest.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict`. PoolSeq samples, no replicates. The snpEff `ANN` field was dropped to reduce file size; the snpEff `EFF` annotation is retained.
-* Added the DEST *D. simulans* SNAPE SNP table (VCF + GDS, Dsim3.1 coordinates): `dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff`
+* Added the DEST_V2 *D. melanogaster* SNAPE SNP table to the [SNP Tables](/data-files/SNP-tables) page (VCF + GDS): `dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict`. PoolSeq samples, no replicates. The snpEff `ANN` field was dropped to reduce file size; the snpEff `EFF` annotation is retained.
+* Added the DEST *D. simulans* SNAPE SNP table (VCF + GDS, Dsim3.1 coordinates): `dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff`
 * Added the *D. simulans* sample metadata to the [Metadata](/data-files/metadata) page
+* Removed the DEST_V1 (10Nov2020) VCF and GDS downloads and the 24Aug2024 VCF download from the SNP Tables page; the 24Aug2024 GDS and the DEST_V1 header BCFs are still available
 
 ### 24 August 2024
 * Newest version is now 24August2024

@@ -14,12 +14,12 @@
 ### run as:  sbatch --array=1-3 ~/DEST-bio.github.io/script/releases/tidyVCFs.sh
 ### sacct -j 24334086
 
-#mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.vcf.gz dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz
+#mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.NOREP.ann.eff.vcf.gz dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz
 
 set -euo pipefail
 
 RSCRIPT=${RSCRIPT:-~/DESTv3/snpCalling/scatter_gather_annotate/vcf2gds.R}
-SIM_VCF=dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz
+SIM_VCF=dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz
 
 VCFS=(
   dest.mel.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz
@@ -58,9 +58,7 @@ run Rscript --vanilla "$RSCRIPT" "$VCF"
 
 mv dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds.gz                    ../gds/dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds
 mv dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds.gz     ../gds/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds
-mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.gds.gz            ../gds/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.gds
+mv dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds.gz                ../gds/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds
 
 
 rm *10Nov2020* *25Feb2023* *26April2023* *3May2024* *8Jun2023*
-
-mv dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.gds dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds

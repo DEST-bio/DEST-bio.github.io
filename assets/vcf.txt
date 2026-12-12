@@ -4,9 +4,3 @@ https://berglandlab.pods.uvarc.io/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.no
 https://berglandlab.pods.uvarc.io/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz.tbi
 https://berglandlab.pods.uvarc.io/vcf/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz
 https://berglandlab.pods.uvarc.io/vcf/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz.tbi
-https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.vcf.gz
-https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.vcf.gz.tbi
-https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.SNAPE.NA.NA.10Nov2020.ann.vcf.gz
-https://berglandlab.pods.uvarc.io/vcf/dest.PoolSeq.SNAPE.NA.NA.10Nov2020.ann.vcf.gz.tbi
-https://berglandlab.pods.uvarc.io/vcf/dest.all.PoolSNP.001.50.10Nov2020.ann.vcf.gz
-https://berglandlab.pods.uvarc.io/vcf/dest.all.PoolSNP.001.50.10Nov2020.ann.vcf.gz.tbi

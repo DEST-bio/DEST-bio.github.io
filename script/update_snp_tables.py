@@ -24,7 +24,7 @@ Two steps, because the data files are on Rivanna and the repo may not be:
      D. melanogaster files are named dest.mel.*; earlier releases were plain dest.* (e.g.
      dest.all.PoolSNP.001.50.24Aug2024.ann.gds), and those rows are still treated as the
      same files, so they lose their "current version" tag. D. simulans files (dest.sim.*)
-     keep their own date (20Nov2025, or 20Nov2025_sim in the VCF names); the page's
+     keep their own date (20Nov2025); the page's
      "current version" line follows the D. melanogaster files.
 
   2. In the repo, update the page (and assets/gds.txt, assets/vcf.txt):
@@ -108,7 +108,7 @@ def section_of(name):
     sys.exit("don't know which table %s belongs in (expected .gds, .vcf.gz or .vcf.gz.tbi)" % name)
 
 
-VERSION_RE = re.compile(r"\.(\d{1,2}[A-Z][a-z]+\d{4})(_[A-Za-z0-9]+)?\.")   # .11Dec2026.  or  .20Nov2025_sim.
+VERSION_RE = re.compile(r"\.(\d{1,2}[A-Z][a-z]+\d{4})(_[A-Za-z0-9]+)?\.")   # .11Dec2026.  (an optional _suffix, e.g. .20Nov2025_sim., is also accepted)
 
 
 def version_of(name):
