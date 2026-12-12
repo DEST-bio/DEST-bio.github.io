@@ -17,8 +17,8 @@ Two steps, because the data files are on Rivanna and the repo may not be:
            /project/berglandlab/DEST/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz \
            /project/berglandlab/DEST/vcf/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz.tbi \
            /project/berglandlab/DEST/gds/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds \
-           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz \
-           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025_sim.norep.eff.vcf.gz.tbi \
+           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz \
+           /project/berglandlab/DEST/vcf/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz.tbi \
            > script/releases/11Dec2026.md5.tsv
 
      D. melanogaster files are named dest.mel.*; earlier releases were plain dest.* (e.g.
