@@ -1,0 +1,10 @@
+# name	md5	bytes
+dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds	c82d27269db6679a44c79be403041e6c	11087681942
+dest.mel.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz	d89c1e03c2cd839e49859d4b64f3cb28	11234171328
+dest.mel.all.PoolSNP.001.50.11Dec2026.ann.vcf.gz.tbi	30664919120efbe15c70b37eb4a6e4ce	112440
+dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds	88ff847ee1e798935d8a345535c0f1bf	53432757918
+dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz	a23292ab727f70ea81c155d06a23336b	48139223809
+dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.vcf.gz.tbi	378a1f2d91ab69a17ddcabfc5d32d330	99399
+dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds	8cbc7b3ed3310967bd806d099acc15d0	1425404553
+dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz	310c50b27f39524188087e78546e96ab	1570175862
+dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.vcf.gz.tbi	8c107da20ca3032d81f9c351249c988a	94146

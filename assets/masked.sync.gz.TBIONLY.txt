@@ -240,11 +240,11 @@ https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Che_Uma_1_2016-09-11/UA_
 https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Che_Var_1_2014-08-18/UA_Che_Var_1_2014-08-18.masked.sync.gz.tbi
 https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Che_Var_1_2015-08-25/UA_Che_Var_1_2015-08-25.masked.sync.gz.tbi
 https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Che_Var_1_2016-08-26/UA_Che_Var_1_2016-08-26.masked.sync.gz.tbi
-https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/RU_Cri_Yal_1_2014-06-20/RU_Cri_Yal_1_2014-06-20.masked.sync.gz.tbi
-https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/RU_Cri_Yal_1_2014-08-27/RU_Cri_Yal_1_2014-08-27.masked.sync.gz.tbi
-https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/RU_Cri_Yal_1_2015-06-24/RU_Cri_Yal_1_2015-06-24.masked.sync.gz.tbi
-https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/RU_Cri_Yal_1_2015-08-24/RU_Cri_Yal_1_2015-08-24.masked.sync.gz.tbi
-https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/RU_Cri_Yal_1_2016-08-20/RU_Cri_Yal_1_2016-08-20.masked.sync.gz.tbi
+https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Cri_Yal_1_2014-06-20/UA_Cri_Yal_1_2014-06-20.masked.sync.gz.tbi
+https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Cri_Yal_1_2014-08-27/UA_Cri_Yal_1_2014-08-27.masked.sync.gz.tbi
+https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Cri_Yal_1_2015-06-24/UA_Cri_Yal_1_2015-06-24.masked.sync.gz.tbi
+https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Cri_Yal_1_2015-08-24/UA_Cri_Yal_1_2015-08-24.masked.sync.gz.tbi
+https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Cri_Yal_1_2016-08-20/UA_Cri_Yal_1_2016-08-20.masked.sync.gz.tbi
 https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Ode_Ode_1_2013-10-15/UA_Ode_Ode_1_2013-10-15.masked.sync.gz.tbi
 https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/UA_Ode_Ode_1_2013-05-16/UA_Ode_Ode_1_2013-05-16.masked.sync.gz.tbi
 https://berglandlab.pods.uvarc.io/dest_mapped/DESTv1/GB_Fif_Dai_1_2015-08-19/GB_Fif_Dai_1_2015-08-19.masked.sync.gz.tbi

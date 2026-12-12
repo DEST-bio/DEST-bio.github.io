@@ -1,3 +1,7 @@
+https://berglandlab.pods.uvarc.io/gds/dest.mel.all.PoolSNP.001.50.11Dec2026.ann.gds
+https://berglandlab.pods.uvarc.io/gds/dest.mel.PoolSeq.SNAPE.001.50.11Dec2026.norep.eff.strict.gds
+https://berglandlab.pods.uvarc.io/gds/dest.sim.all.SNAPE.001.50.20Nov2025.norep.eff.gds
+https://berglandlab.pods.uvarc.io/gds/dest.all.PoolSNP.001.50.24Aug2024.ann.gds
 https://berglandlab.pods.uvarc.io/gds/dest.PoolSeq.PoolSNP.001.50.10Nov2020.ann.gds
 https://berglandlab.pods.uvarc.io/gds/dest.PoolSeq.SNAPE.NA.NA.10Nov2020.ann.gds
 https://berglandlab.pods.uvarc.io/gds/dest.all.PoolSNP.001.50.10Nov2020.ann.gds
